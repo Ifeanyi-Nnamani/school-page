@@ -1,0 +1,41 @@
+.first{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-style: italic;background-color: rgb(39, 39, 57);margin: 20px;padding: 20px;border: 2px;
+
+}
+.h1{
+    color: rgba(5, 20, 225, 0.903);
+    text-align: center;
+}
+.p1{text-align: center;font-style: italic;
+    background-color: rgb(245, 246, 248);border: 2px;margin: 2px;padding: 20px;text-align: justify;
+
+}
+/* Presentational styles */
+.p1{
+  
+width: 100px;
+  height: 50px;
+  padding: 20px;
+  border: 1px solid;
+
+}
+.h2{background-color: rgb(39, 39, 57);text-align: center;color: blue;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-style: italic;
+
+}
+.p2{text-align: justify;color: rgb(0, 0, 18)
+
+}
+.p3{
+    text-align: justify;
+}
+.h3{
+   color: blue;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-style: italic;
+}
+.p4{text-align: justify;
+    
+}
+.h4{color: blue;
+
+}
+.h5{
+    color: blue;
+}
